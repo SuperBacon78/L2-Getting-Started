@@ -1,0 +1,6 @@
+print ("Welcome to Codlingal")
+print (12)
+print ("my name is everett",12)
+print ("hello\nworld")
+print(True)
+print(False)
